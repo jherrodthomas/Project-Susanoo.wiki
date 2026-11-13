@@ -127,7 +127,7 @@ without a clause mapping, traceable evidence and a named human who accepted the 
 ## The system
 
 <p align="center">
-  <img src="assets/docs/wiki/images/sus-i1-context.svg" alt="SUS-I1 system context: walker, UAV, integration manager and ground support inside the boundary; pilot, observer, crew, bystanders, terrain, airspace, GNSS/RF and weather outside, joined by numbered interfaces" width="100%">
+  <img src="images/sus-i1-context.svg" alt="SUS-I1 system context: walker, UAV, integration manager and ground support inside the boundary; pilot, observer, crew, bystanders, terrain, airspace, GNSS/RF and weather outside, joined by numbered interfaces" width="100%">
 </p>
 
 | SUS-M1 · Piloted walker | SUS-A1 · Observation UAV | SUS-I1 · Integration |
@@ -136,8 +136,8 @@ without a clause mapping, traceable evidence and a named human who accepted the 
 
 <table>
   <tr>
-    <td width="55%"><img src="assets/docs/wiki/images/3d-s3-01-dusk.png" alt="3D replay of hazard scene S3-01: the walker tips on a slope after a slow supply leak; synthetic, no evidence credit"></td>
-    <td width="45%"><img src="assets/docs/wiki/images/sim-sc-01.svg" alt="Scenario SC-01: slow supply leak on a slope, intended safe stop versus performed tip"></td>
+    <td width="55%"><img src="images/3d-s3-01-dusk.png" alt="3D replay of hazard scene S3-01: the walker tips on a slope after a slow supply leak; synthetic, no evidence credit"></td>
+    <td width="45%"><img src="images/sim-sc-01.svg" alt="Scenario SC-01: slow supply leak on a slope, intended safe stop versus performed tip"></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><sub>Hazard scene S3-01 and scenario SC-01: a slow supply leak on a 9° slope tips the walker before load holding engages. Synthetic; this finding fed back into HAZ-WLK-002. <a href="https://github.com/jherrodthomas/Project-Susanoo/blob/main/docs/3d/index.html">All 3D scenes</a></sub></td>
